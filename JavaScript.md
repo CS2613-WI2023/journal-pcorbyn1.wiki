@@ -174,15 +174,12 @@ f();
 
 ⭐ The JavaScript Engine:
 
+ * JavaScript Engine is a program that executes the javascript code 
 
+ * Similar to the JVM (Java Virtual Machine) these machines (or engines) are what make the computer understand the code written by us (humans!). It 
+   translates the JavaScript code into a language the computer understands. 
 
-> 
-
-JavaScript Engine is a program that executes the javascript code 
-
-Similar to the JVM (Java Virtual Machine) these machines (or engines) are what make the computer understand the code written by us (humans!). It translates the JavaScript code into a language the computer understands. 
-This makes JavaScript easier for humans to read and understand but essentially more difficult for a computer to understand.
-> 
+ * This makes JavaScript easier for humans to read and understand but essentially more difficult for a computer to understand.
 
 ❗ JavaScript is a _high-level interpreted_ programming language meaning there is a strong abstraction from the details of the computer. 
 
