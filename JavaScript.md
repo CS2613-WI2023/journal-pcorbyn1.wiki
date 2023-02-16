@@ -13,6 +13,12 @@ var x = 1; // var - creates a variable that can be changed, if it is declared in
 let x = 1; // let - creates a variable that can be changed
 x = 1;
 ~~~
+### Comments
+
+⭐ One-Line comments -> //
+
+⭐ Multi-Line comments -> /*(multiple lines of code)*/
+
 ### Classes 
 ⭐ You can create a class in JavaScript by using the keyword _**class**_
 
@@ -56,6 +62,19 @@ function toString(){
     return "Hello this is " + name + JavaScript Journal!";
 }
 ~~~
+
+### Methods
+
+⭐ Methods can be called on objects in JavaScript
+
+* Example Method:
+ 
+~~~
+person.name = function () {
+  return this.firstName + " " + this.lastName;
+};
+~~~
+
 ## 📚 Data Structures & Libraries
 ### Data Structures
 ⭐ JavaScript has **primitive (built in)** and **non-primitive (not built in)** data structures
@@ -84,11 +103,24 @@ const myObj = {
 
 ❗ **JSON (JavaScript Object Notation)** is a text-based format for representing structured data that can be used independently from JavaScript! Many programming environments must parse and generate JSON for data  
 
+* JSON Structure:
+
+~~~
+{
+"employees":[
+  {"firstName":"John", "lastName":"Doe"},
+  {"firstName":"Anna", "lastName":"Smith"},
+  {"firstName":"Peter", "lastName":"Jones"}
+]
+}
+~~~
+
 ⭐ Some other Data Structures that can be implemented in JavaScript are:
 * Stack
 * Queue & Priority Queue
 * Linked List
 * Tree
+
 ❗ As you can see, JavaScript supports all the common data structures needed to implement many algorithms!
 
 ### Libraries
@@ -97,6 +129,11 @@ const myObj = {
 * jQuery - a library that simplifies the use of HTML documents
 * D3.js - a library for manipulating documents based on data 
 
+### Frameworks
+⭐ Alongside some fabulous libraries, JavaScript also has several supported frameworks such as:
+* AngularJs - used to create front-end of web apps
+* Bootstrap - also used for front-end web development
+* Vue.js - another front-end framework
    
 ## 🖥️ Supported Paradigms
 
@@ -104,6 +141,7 @@ const myObj = {
 * Object Oriented Programming
 * Functional Programming
 * Procedural Programming
+* Asynchronous Programming
 
 ❗ There are seven built-in types in JavaScript (although you do not need to declare them), they are:
 * null
@@ -119,6 +157,8 @@ Variables in JavaScript do not have types however the values stored inside them 
 These types can be found by using the `typeof()` operator
 
 ⭐ Object-Oriented Programming
+
+* OOP is a paradigm that focuses on objects and their reusability & relation
 
 * In JavaScript, Classes can be created and used as objects within other classes 
 
@@ -146,7 +186,13 @@ let student1 = new Student('Paige');
 student1.greet();
 ~~~
 
-⭐ Asynchronous Programming is a paradigm supported by JavaScript that allows your program to start a long-running task and still respond to other events while the task runs! 
+⭐ Asynchronous Programming 
+
+* paradigm supported by JavaScript that allows your program to start a long-running task and still respond to other events while the task runs
+
+* implemented by using asynchronous callbacks or promises  
+
+* commonly used in web development
 
 ❗ Asynchronous Programming makes programs faster and more responsive - improving overall performance!
 
@@ -167,8 +213,23 @@ async function f() {
 f();
 ~~~
 
+⭐ Functional Programming 
+
+* Paradigm focused on using functions to solve problems 
+
+* Commonly used for data processing & analysis
+
+⭐ Procedural Programming
+
+* paradigm based on the concept of the procedure call.
+
+* procedures contain a series of computational steps
+
+* any given procedure might be called at any point during a program's execution, this can be done by other procedures or itself
+
+
 ## 🚗 Under-the-hood
-⭐ JavaScript is single-threaded and synchronous language: It can only execute one thing at a time & it executes them line by line from top to bottom.
+⭐ JavaScript is a single-threaded and synchronous language: It can only execute one thing at a time & it executes them line by line from top to bottom.
 
 ⭐ JavaScript can be used for both _scripting_ & _programming_
 
@@ -182,8 +243,6 @@ f();
  * This makes JavaScript easier for humans to read and understand but essentially more difficult for a computer to understand.
 
 ❗ JavaScript is a _high-level interpreted_ programming language meaning there is a strong abstraction from the details of the computer. 
-
-
 
 
 ###  References 
