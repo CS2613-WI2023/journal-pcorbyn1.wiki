@@ -110,7 +110,7 @@ Useful for explaining complex code.
 - **Lists**
       - Lists in Racket are singly-linked
       - Lists are created using parentheses and commas to separate elements & can be filled with any type of value, including other lists
-      
+     
 ❗ Example
 
 ~~~~
@@ -119,11 +119,12 @@ Useful for explaining complex code.
 (build-list 10 values) ; creates a list of size 10 out of the variable values 
 ~~~
 
+
 - **Vectors**
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
 
 ❗ Example
- 
+
 ~~~
 (make-vector 3 2)
 (define v (make-vector 5 (box 3))
