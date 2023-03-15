@@ -1,5 +1,6 @@
 ## ℹ️ Intro
-⭐   Racket is a modern functional programming language, it is a dialect of Lisp and Scheme. Racket is considered a language-oriented programming language
+⭐   Racket is a modern functional programming language, it is a dialect of Lisp and Scheme. Racket is considered a language-oriented programming language 
+![](https://www.google.com/search?q=racket&tbm=isch&chips=q:racket,g_1:clipart:-I44MaPhJZk%3D&rlz=1C1CHBF_enCA949CA949&hl=en&sa=X&ved=2ahUKEwjwwuDqmd79AhV_EGIAHTU4AN0Q4lYoAnoECAEQKg&biw=1263&bih=577#imgrc=O_n74_VQvSKJaM)
 
 ## ✍️ Syntax & Semantics
 ⭐ The syntax of Racket is based on S-expressions, these are simple expressions that use parentheses to denote a function call or a list. Here are some features of Racket's syntax:
@@ -139,7 +140,9 @@ Useful for explaining complex code.
         
 - **Sets**
       - Sets are collections of unique values. 
+
          - **Hash Sets** are sets whose elements are compared with `equal?` 
+
            - Hash sets are either immutable or mutable 
       
 ### Libraries 
