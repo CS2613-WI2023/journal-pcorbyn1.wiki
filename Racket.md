@@ -124,13 +124,12 @@ Useful for explaining complex code.
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
 
 ❗ Example
-
-
-       ~~~
-       (make-vector 3 2)
-       (define v (make-vector 5 (box 3))
-       (set-box! (vector-ref v 0) 7)
-       ~~~
+ 
+~~~
+(make-vector 3 2)
+(define v (make-vector 5 (box 3))
+(set-box! (vector-ref v 0) 7)
+~~~
 
 - **Hash Tables**
         - Hash tables are associative arrays, which allow you to store and retrieve values based on keys. Hash tables are created using the hash 
@@ -140,7 +139,9 @@ Useful for explaining complex code.
         
 - **Sets**
         - Sets are collections of unique values. 
+
         - **Hash Sets** are sets whose elements are compared with `equal?` 
+
                - Hash sets are either immutable or mutable 
       
 ### Libraries 
