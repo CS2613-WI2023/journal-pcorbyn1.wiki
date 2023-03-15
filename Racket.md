@@ -138,11 +138,9 @@ Useful for explaining complex code.
 ❗ Example:  `(hash-ref (hash) "hi")`
         
 - **Sets**
-
-        - Sets are collections of unique values. 
-
-        - **Hash Sets** are sets whose elements are compared with `equal?` 
-               - Hash sets are either immutable or mutable 
+      - Sets are collections of unique values. 
+      - **Hash Sets** are sets whose elements are compared with `equal?` 
+           - Hash sets are either immutable or mutable 
       
 ### Libraries 
 
