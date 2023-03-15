@@ -7,11 +7,10 @@
 ### Variables
 
 - Racket uses the let expression to define variables. This allows you to bind a value to a variable name so it can be used in your code!
-❗ Example:
 
-~
-(let((x 2)) x)
-~
+❗ Example: '(let ((x 2)) x)'
+
+
 
 
 
