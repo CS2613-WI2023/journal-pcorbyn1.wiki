@@ -111,10 +111,10 @@ Useful for explaining complex code.
       - Lists in Racket are singly-linked
       - Lists are created using parentheses and commas to separate elements & can be filled with any type of value, including other lists
       
-      ❗ Example
+❗ Example
 
 
-       ~~~~
+        ~~~~
        (list 1 2 3 4)
        (list (list 1 2) (list 3 4))
        (build-list 10 values) ; creates a list of size 10 out of the variable values 
@@ -123,7 +123,7 @@ Useful for explaining complex code.
 - **Vectors**
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
 
-       ❗ Example
+❗ Example
 
 
        ~~~
@@ -136,7 +136,7 @@ Useful for explaining complex code.
         - Hash tables are associative arrays, which allow you to store and retrieve values based on keys. Hash tables are created using the hash 
           keyword, and can have any type of value as a key or a value.
 
-        ❗ Example:  `(hash-ref (hash) "hi")`
+❗ Example:  `(hash-ref (hash) "hi")`
         
 - **Sets**
         - Sets are collections of unique values. 
