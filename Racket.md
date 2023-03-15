@@ -14,18 +14,24 @@
 
 - There are two types of comments in Racket:
 
-1. **Line comments**: Line comments start with a semicolon (;) and extend to the end of the line. Line comments are used to add short, one-line explanations to your code. For example, the following code uses a line comment to explain the purpose of a variable:
+ 1. **Line comments**: Line comments start with a semicolon (;) and extend to the end of the line. Line comments are used to add short, one-line 
+ explanations to your code. For example, the following code uses a line comment to explain the purpose of a variable:
 
 `(define x 10) ; Initialize x to 10`
 
-2. **Block comments:** Block comments start with #| and end with |#. Block comments can span multiple lines and are used to add longer, more detailed explanations to your code. For example:
+ 2. **Block comments:** Block comments start with #| and end with |#. Block comments can span multiple lines and are used to add longer, more detailed 
+ explanations to your code. For example:
 
-`#|
+~~~
+#|
 This is a block comment.
+
 It can span multiple lines.
+
 Useful for explaining complex code.
 |# 
-`
+~~~
+
 
 
 
