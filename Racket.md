@@ -141,9 +141,7 @@ Useful for explaining complex code.
         
 - **Sets**
       - Sets are collections of unique values. 
-      - **Hash Sets** are sets whose elements are compared with `equal?` 
-      - Hash sets are either immutable or mutable 
-      
+     
 ### Libraries 
 
 - **Standard Libraries**
