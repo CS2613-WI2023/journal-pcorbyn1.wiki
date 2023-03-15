@@ -159,13 +159,15 @@ Useful for explaining complex code.
 
 ### Functional Programming
 
+- Racket is primarily a functional programming language, which means it supports the creation and manipulation of functions as first-class objects. In Racket, functions are treated as values and can be passed as arguments to other functions, returned as values from functions, and stored in data structures.
+
 ### Object-Oriented Programming
 
-### Logic Programming
-
-### Imperative Programming
+- Racket also supports object-oriented programming (OOP). Racket's OOP system is based on the message-passing paradigm, where objects send messages to each other to interact. Racket's object system provides support for classes, objects, inheritance, and encapsulation. Racket's OOP system is based on the class and struct keywords.
 
 ### Concurrent Programming
+
+- Racket also provides support for concurrent programming through its thread library. Racket's thread library provides support for creating and managing threads, synchronization primitives like locks and semaphores, and communication between threads.
 
 ## 🚗 Under-the-hood
 
