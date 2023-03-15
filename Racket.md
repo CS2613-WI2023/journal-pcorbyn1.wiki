@@ -114,11 +114,11 @@ Useful for explaining complex code.
 ❗ Example
 
 
-        ~~~~
-       (list 1 2 3 4)
-       (list (list 1 2) (list 3 4))
-       (build-list 10 values) ; creates a list of size 10 out of the variable values 
-       ~~~
+~~~~
+(list 1 2 3 4)
+(list (list 1 2) (list 3 4))
+(build-list 10 values) ; creates a list of size 10 out of the variable values 
+~~~
 
 - **Vectors**
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
@@ -141,7 +141,6 @@ Useful for explaining complex code.
         - Sets are collections of unique values. 
 
         - **Hash Sets** are sets whose elements are compared with `equal?` 
-
                - Hash sets are either immutable or mutable 
       
 ### Libraries 
