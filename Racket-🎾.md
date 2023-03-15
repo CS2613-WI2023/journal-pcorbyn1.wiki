@@ -171,27 +171,29 @@ Useful for explaining complex code.
 
 ## 🚗 Under-the-hood
 
+### Performance
+
+⭐ Racket is an interpreted and compiled language 
+
+⭐ The Racket compiler creates bytecode from the Racket code which is executed by the Racket VM
+
+⭐ Racket provides a Just-In-Time (JIT) compiler, which is a type of compiler that generates machine code at runtime, rather than ahead of time. 
 
 
+### Memory 
 
+⭐ Racket uses both malloc and allocation functions provided by a garbage collector
 
+⭐ Racket CGC uses a conservative garbage collector. This garbage collector normally only recognizes pointers to the beginning of allocated obje
 
+## 🧠 My thoughts
 
-
-
-
-
-
-
-
-
-
-
-
-
+- Overall I was not the biggest fan of Racket as the documentation was not as extensive and helpful as Python & JavaScript so it was difficult to figure out errors and bugs.  
 
 ### ✔️ References
 
 - [Intro](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 - [Beautiful Racket](https://beautifulracket.com/)
 - [Overall Info](https://docs.racket-lang.org/)
+- [Performance](https://docs.racket-lang.org/guide/performance.html)
+- [Memory](https://docs.racket-lang.org/inside/im_memoryalloc.html)
