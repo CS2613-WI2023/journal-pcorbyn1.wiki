@@ -112,7 +112,6 @@ Useful for explaining complex code.
       - Lists are created using parentheses and commas to separate elements & can be filled with any type of value, including other lists
       
       ❗ Example
-
        ~~~~
        (list 1 2 3 4)
        (list (list 1 2) (list 3 4))
@@ -123,7 +122,6 @@ Useful for explaining complex code.
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
 
        ❗ Example
-
        ~~~
        (make-vector 3 2)
        (define v (make-vector 5 (box 3))
@@ -134,7 +132,7 @@ Useful for explaining complex code.
         - Hash tables are associative arrays, which allow you to store and retrieve values based on keys. Hash tables are created using the hash 
           keyword, and can have any type of value as a key or a value.
 
-        ❗ Example: `(hash-ref (hash) "hi")`
+        ❗ Example:  `(hash-ref (hash) "hi")`
         
 - **Sets**
         - Sets are collections of unique values. 
@@ -180,8 +178,4 @@ Useful for explaining complex code.
 
 - [Intro](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 - [Beautiful Racket](https://beautifulracket.com/)
-- [Overall Info](https://docs.racket-lang.org/)([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 1 2 3 4)
-'(1 2 3 4)
-
-> ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 1 2) ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 3 4))
-'((1 2) (3 4))
+- [Overall Info](https://docs.racket-lang.org/)([list](https://docs.racket-lang.org)
