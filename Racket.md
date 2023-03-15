@@ -192,4 +192,4 @@ Useful for explaining complex code.
 
 - [Intro](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 - [Beautiful Racket](https://beautifulracket.com/)
-- [Overall Info](https://docs.racket-lang.org/)([list](https://docs.racket-lang.org)
+- [Overall Info](https://docs.racket-lang.org/)
