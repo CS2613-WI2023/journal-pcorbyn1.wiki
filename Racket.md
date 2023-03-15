@@ -113,7 +113,7 @@ Useful for explaining complex code.
      
 ❗ Example
 
-~~~~
+~~~
 (list 1 2 3 4)
 (list (list 1 2) (list 3 4))
 (build-list 10 values) ; creates a list of size 10 out of the variable values 
