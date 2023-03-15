@@ -57,7 +57,7 @@ Useful for explaining complex code.
 
 - In Racket, a true boolean is represented as `#true` or `#t` and false is `#false` or `#f`
 
-- You can invert boolean values in racket using the **not** exoression:
+- You can invert boolean values in racket using the **not** expression:
 
    ~~~
    (if (not #false) 'true 'false) ; 'true 
@@ -102,7 +102,52 @@ Useful for explaining complex code.
 ~~~
 
 ## 📚 Data Structures & Libraries
+
+⭐ Racket has a variety of data structures and libraries which makes it a versatile language that can execute a range of programming tasks. 
+
 ### Data Structures
+
+- **Lists**
+      - Lists in Racket are singly-linked
+      - Lists are created using parentheses and commas to separate elements & can be filled with any type of value, including other lists
+      
+      ❗ Example
+
+       ~~~~
+       (list 1 2 3 4)
+       (list (list 1 2) (list 3 4))
+       (build-list 10 values) ; creates a list of size 10 out of the variable values 
+       ~~~
+
+- **Vectors**
+       - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
+
+       ❗ Example
+
+       ~~~
+       (make-vector 3 2)
+       (define v (make-vector 5 (box 3))
+       (set-box! (vector-ref v 0) 7)
+       ~~~
+
+- **Hash Tables**
+        - Hash tables are associative arrays, which allow you to store and retrieve values based on keys. Hash tables are created using the hash 
+          keyword, and can have any type of value as a key or a value.
+
+        ❗ Example: `(hash-ref (hash) "hi")`
+        
+- **Sets**
+        - Sets are collections of unique values. 
+        - **Hash Sets** are sets whose elements are compared with `equal?` 
+               - Hash sets are either immutable or mutable 
+      
+### Libraries 
+
+- **Standard Libraries**
+
+- **GUI Libraries**
+
+- **Math Libraries**
 
 
    
@@ -135,4 +180,8 @@ Useful for explaining complex code.
 
 - [Intro](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 - [Beautiful Racket](https://beautifulracket.com/)
-- [Overall Info](https://docs.racket-lang.org/)
+- [Overall Info](https://docs.racket-lang.org/)([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 1 2 3 4)
+'(1 2 3 4)
+
+> ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 1 2) ([list](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29) 3 4))
+'((1 2) (3 4))
