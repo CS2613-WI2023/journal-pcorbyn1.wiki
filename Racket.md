@@ -112,6 +112,8 @@ Useful for explaining complex code.
       - Lists are created using parentheses and commas to separate elements & can be filled with any type of value, including other lists
       
       ❗ Example
+
+
        ~~~~
        (list 1 2 3 4)
        (list (list 1 2) (list 3 4))
@@ -122,6 +124,8 @@ Useful for explaining complex code.
        - Vectors are like lists, but with random access. Vectors are created using the `vector` keyword, and are indexed using square brackets.
 
        ❗ Example
+
+
        ~~~
        (make-vector 3 2)
        (define v (make-vector 5 (box 3))
