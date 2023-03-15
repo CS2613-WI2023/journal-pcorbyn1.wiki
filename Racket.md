@@ -1,8 +1,6 @@
 ## ℹ️ Intro
 ⭐   Racket is a modern functional programming language, it is a dialect of Lisp and Scheme. Racket is considered a language-oriented programming language 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freeimages.com%2Fpremium-clipart%2Ftennis-racquet-tennis-ball-4834818&psig=AOvVaw06BavDFBhG1yDWmgnItHdk&ust=1678978883990000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCICOx_KZ3v0CFQAAAAAdAAAAABAI)
-
 ## ✍️ Syntax & Semantics
 ⭐ The syntax of Racket is based on S-expressions, these are simple expressions that use parentheses to denote a function call or a list. Here are some features of Racket's syntax:
 
@@ -145,17 +143,29 @@ Useful for explaining complex code.
 ### Libraries 
 
 - **Standard Libraries**
-     
+     - Racket's standard library provides a range of built-in functions and data structures that are used in most Racket programs. Some of the key 
+       features include support for input/output, regular expressions, and concurrency.
 
 - **GUI Libraries**
+     - Racket provides several GUI libraries, including a built-in library called `racket/gui`.
 
 - **Math Libraries**
+     - Racket has a range of math libraries, including support for complex numbers, matrices, and statistical functions.
 
 
    
 ## 🖥️ Supported Paradigms
+⭐ Racket is a multi-paradigm programming language so it supports multiple different programming paradigms. The main paradigms supported by racket are:
 
+### Functional Programming
 
+### Object-Oriented Programming
+
+### Logic Programming
+
+### Imperative Programming
+
+### Concurrent Programming
 
 ## 🚗 Under-the-hood
 
