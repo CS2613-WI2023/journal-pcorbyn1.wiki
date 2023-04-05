@@ -1,6 +1,6 @@
 # 🔬 Introduction
 
-MATLAB is a powerful programming language and computing environment widely used in science, engineering, and mathematics.
+MATLAB is a powerful programming language and computing environment widely used in science, engineering, and math.
 
 # 📖 Syntax & Semantics
 
